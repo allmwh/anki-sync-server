@@ -2,7 +2,7 @@ FROM rust:1.85.0
 # need to install package or sync server build fails
 RUN apt-get update && apt-get install protobuf-compiler -y
 
-RUN cargo install --git https://github.com/ankitects/anki.git --rev c2d0ab093763cc00321732deca7725adb645b832 anki-sync-server
+RUN cargo install --git https://github.com/ankitects/anki.git --rev 3bd448040c3dd432134fa2e0284dd9a703b0b726 anki-sync-server
 
 ENV SYNC_PORT=27701
 ENV SYNC_BASE=/sync
